@@ -9,6 +9,7 @@ School of Computer Science \n
 Shanghai Jiao Tong University \n
 Email: kingczn1314@sjtu.edu.cn \n
 [https://scholar.google.com/citations?user=VfJwNnoAAAAJ&hl=zh-CN Google Scholar] \n
+[https://dblp.org/pid/299/5175.html DBLP]
 ~~~
 
 == About Me
@@ -18,7 +19,7 @@ I am a Ph.D. Candidate in the School of Computer Science at [https://www.sjtu.ed
 My research spans three main areas:
 
 - *Serverless Computing*: FAASHARE (TPDS'26), AARC (DAC'25), Ephemera (TACO'25), SMORE (TPDS'25), FasDL (TC'24), SMSS (JSAC'23).
-- *Large Model Inference*: Hermes (ICCD'24).
+- *Large Model Inference*: Hermes (ICCD'24), CellServe (TACO'26)
 - *Quantum Computing*: FedCompass (ICASSP'26), HWDSQP (JSAC'25), QFI-Opt (SPE'25).
 
 == Education
