@@ -1,7 +1,7 @@
 #!/bin/bash
 # Generate HTML from jemdoc sources in src/
 # Usage: bash generate.sh
-# Prerequisite: conda activate jemdoc
+# Prerequisite: Python 3
 set -e
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 cd "$ROOT"

@@ -1,7 +1,7 @@
 @echo off
 REM Generate HTML from jemdoc sources in src\
 REM Usage: generate.bat
-REM Prerequisite: conda activate jemdoc
+REM Prerequisite: Python 3
 cd /d %~dp0
 
 echo ==^> Generating HTML from src\*.jemdoc ...
