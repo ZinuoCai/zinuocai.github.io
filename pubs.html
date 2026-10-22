@@ -22,17 +22,22 @@
 <div id="toptitle">
 <h1>Publication</h1>
 </div>
-<div class="pub-nav">
-  <a href="#2026">2026</a>
-  <a href="#2025">2025</a>
-  <a href="#2024">2024</a>
-  <a href="#2023">2023</a>
-  <a href="#2021">2021</a>
-</div>
+<!-- Filter metadata - edit when adding a paper. On each .pub-item below set:
+     data-year="YYYY"   publication year (always set)
+     data-role          omit for a normal co-authored paper;
+                        "first"   = first-listed author
+                        "cofirst" = co-first author (marked with #, not first-listed)
+                        "corr"    = corresponding author; also mark your name with
+                                    <sup>*</sup> and add a "* Corresponding author." footnote
+     data-ccf="a"|"b"   only when the paper carries a CCF-A / CCF-B badge.
+   The filter chips are generated from these attributes automatically -
+   the toolbar never needs editing when adding papers. -->
+<div class="pub-toolbar" id="pub-filters"></div>
+<p id="pub-empty" class="pub-empty" hidden>No publications match the current filters.</p>
 <a name="2026"></a>
 <h2>2026</h2>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2026" data-role="first" data-ccf="b">
   <div class="pub-tag">[J24]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="">Hermes+: Adaptive Memory-Efficient Pipeline Inference for Large Models on Edge Devices</a> <span class="ccf">CCF-B</span></div>
@@ -41,7 +46,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2026">
   <div class="pub-tag">[J23]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="">Measuring Long-Context Empathy in Large Language Models via Emotional Consistency</a></div>
@@ -50,7 +55,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2026">
   <div class="pub-tag">[J22]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="">ActSyncDT: A Cloud-Edge Collaborative Healthcare Digital Twin Framework with Low-Cost and High-Fidelity Synchronization</a></div>
@@ -59,7 +64,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2026" data-ccf="b">
   <div class="pub-tag">[C6]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="">MigMoE: Task-Aware Expert Migration for Faster and More Balanced Expert-Parallel MoE Inference</a> <span class="ccf">CCF-B</span></div>
@@ -68,7 +73,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2026" data-ccf="a">
   <div class="pub-tag">[J21]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="">CELLServe: An SLO-Aware and Cost Efficient LLMs Serving System For Serverless Computing Environments</a> <span class="ccf">CCF-A</span></div>
@@ -77,7 +82,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2026" data-role="cofirst" data-ccf="a">
   <div class="pub-tag">[J20]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="">FAASHARE: Enabling Generic Low-Latency and SLO-Aware GPU Sharing in Serverless Computing</a> <span class="ccf">CCF-A</span></div>
@@ -86,7 +91,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2026" data-ccf="a">
   <div class="pub-tag">[J19]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="">MMK: A Hybrid Scheduling Framework for Fine-Grained GPU Sharing for Deep Learning Applications</a> <span class="ccf">CCF-A</span></div>
@@ -95,7 +100,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2026" data-ccf="b">
   <div class="pub-tag">[C5]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/11460735">FedCompass: Federated Clustered and Periodic Aggregation Framework for Hybrid Classical-Quantum Models</a> <span class="ccf">CCF-B</span></div>
@@ -105,7 +110,7 @@
 </div>
 <a name="2025"></a>
 <h2>2025</h2>
-<div class="pub-item">
+<div class="pub-item" data-year="2025" data-role="cofirst" data-ccf="a">
   <div class="pub-tag">[C4]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://dl.acm.org/doi/abs/10.1109/DAC63849.2025.11132894">AARC: Automated Affinity-aware Resource Configuration for Serverless Workflows</a> <span class="ccf">CCF-A</span></div>
@@ -114,7 +119,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2025" data-ccf="b">
   <div class="pub-tag">[J18]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://onlinelibrary.wiley.com/doi/10.1002/spe.70048">QFI-Opt: Communication-Efficient Quantum Federated Learning via Quantum Fisher Information</a> <span class="ccf">CCF-B</span></div>
@@ -123,7 +128,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2025">
   <div class="pub-tag">[J17]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/11304192">FedACL: A Collaborative Federated Fine-Tuning Framework for Large Language Models with AWLoRA and Contrastive Learning</a></div>
@@ -132,7 +137,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2025" data-ccf="a">
   <div class="pub-tag">[J16]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/11230091">HeShare: Energy-Aware and Efficient Multi-Task GPU Sharing in Heterogeneous GPU-based Computing Systems</a> <span class="ccf">CCF-A</span></div>
@@ -141,7 +146,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2025" data-role="cofirst" data-ccf="a">
   <div class="pub-tag">[J15]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3747846">Ephemera: Accelerating I/O-Intensive Serverless Workloads with a Harvested In-memory File System</a> <span class="ccf">CCF-A</span></div>
@@ -150,7 +155,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2025" data-role="cofirst" data-ccf="a">
   <div class="pub-tag">[J14]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10912752">SMORE: Enhancing GPU Utilization in Deep Learning Clusters by Serverless-based Co-location Scheduling</a> <span class="ccf">CCF-A</span></div>
@@ -159,7 +164,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2025" data-ccf="a">
   <div class="pub-tag">[J13]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10993400">HWDSQP: a Historical Weighted and Dynamic Scheduling Quantum Protocol to Enhance Communication Reliability</a> <span class="ccf">CCF-A</span></div>
@@ -168,7 +173,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2025">
   <div class="pub-tag">[J12]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0141938225000277">HyperTuneFaaS: A Serverless Framework for Hyperparameter Tuning in Image Processing Models</a></div>
@@ -178,7 +183,7 @@
 </div>
 <a name="2024"></a>
 <h2>2024</h2>
-<div class="pub-item">
+<div class="pub-item" data-year="2024" data-role="cofirst" data-ccf="a">
   <div class="pub-tag">[J11]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10732012">FasDL: An Efficient Serverless-Based Training Architecture with Communication Optimization and Resource Configuration</a> <span class="ccf">CCF-A</span></div>
@@ -187,7 +192,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2024" data-ccf="a">
   <div class="pub-tag">[J10]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3701997">MemoriaNova: Optimizing Memory-Aware Model Inference on Edge Devices</a> <span class="ccf">CCF-A</span></div>
@@ -196,7 +201,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2024">
   <div class="pub-tag">[J9]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10630536">Slob: Suboptimal load balancing scheduling in local heterogeneous gpu clusters for large language model inference</a></div>
@@ -205,7 +210,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2024" data-role="first">
   <div class="pub-tag">[J8]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10601537">LLMaaS: Serving Large Language Models on Trusted Serverless Computing Platforms</a></div>
@@ -214,7 +219,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2024" data-role="first">
   <div class="pub-tag">[J7]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10568243">SPSC: Stream Processing Framework Atop Serverless Computing for Industrial Big Data</a></div>
@@ -223,7 +228,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2024">
   <div class="pub-tag">[J6]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10412198">Deep Convolutional Linear Precoder Neural Network for Rate Splitting Strategy of Aerial Computing Networks</a></div>
@@ -232,7 +237,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2024" data-ccf="b">
   <div class="pub-tag">[C3]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10818154">Hermes: Memory-Efficient Pipeline Inference for Large Models on Edge Devices</a> <span class="ccf">CCF-B</span></div>
@@ -243,7 +248,7 @@
 <a name="2023"></a>
 <h2>2023</h2>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2023" data-ccf="a">
   <div class="pub-tag">[C2]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3580305.3599527">Towards Variance Reduction for Reinforcement Learning of Industrial Decision-making Tasks: A Bi-Critic based Demand-Constraint Decoupling Approach</a> <span class="ccf">CCF-A</span></div>
@@ -252,7 +257,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2023" data-role="first" data-ccf="a">
   <div class="pub-tag">[J5]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10368082">SMSS: Stateful Model Serving in Metaverse With Serverless Computing and GPU Sharing</a> <span class="ccf">CCF-A</span></div>
@@ -261,7 +266,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2023">
   <div class="pub-tag">[J4]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10237322">Sustainable serverless computing with cold-start optimization and automatic workflow resource scheduling</a></div>
@@ -270,7 +275,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2023" data-role="first">
   <div class="pub-tag">[J3]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10225426">RIDIC: Real-Time Intelligent Transportation System With Dispersed Computing</a></div>
@@ -279,7 +284,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2023">
   <div class="pub-tag">[J2]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10177981">faaShark: An end-to-end network traffic analysis system atop serverless computing platforms</a></div>
@@ -288,7 +293,7 @@
   </div>
 </div>
 
-<div class="pub-item">
+<div class="pub-item" data-year="2023" data-role="first">
   <div class="pub-tag">[J1]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10093889">GUARDIAN: A Hardware-Assisted Distributed Framework to Enhance Deep Learning Security</a></div>
@@ -298,7 +303,7 @@
 </div>
 <a name="2021"></a>
 <h2>2021</h2>
-<div class="pub-item">
+<div class="pub-item" data-year="2021" data-role="first" data-ccf="a">
   <div class="pub-tag">[C1]</div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://www.ijcai.org/proceedings/2021/0083.pdf">Themis: A Fair Evaluation Platform for Computer Vision Competitions</a> <span class="ccf">CCF-A</span></div>
@@ -306,9 +311,10 @@
     <div class="pub-venue">in Proc. of the International Joint Conference on Artificial Intelligence (IJCAI), 2021.</div>
   </div>
 </div>
+<script src="pubs-filter.js"></script>
 <div id="footer">
 <div id="footer-text">
-Last updated: 2026-08-29 14:27:19 GMT+8.
+Last updated: 2026-09-07 12:07:03 GMT+8.
 </div>
 </div>
 </td>
