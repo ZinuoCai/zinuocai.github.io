@@ -603,6 +603,12 @@ img.eqwl {
     color: var(--color-text-venue);
 }
 
+.pub-legend {
+    margin: 0 0 8px;
+    font-size: 0.85em;
+    color: var(--color-text-venue);
+}
+
 .ccf {
     display: inline-block;
     font-size: 0.72em;
