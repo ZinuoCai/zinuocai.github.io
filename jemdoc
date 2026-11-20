@@ -226,6 +226,7 @@ def standardconf():
   [bodyend]
   <a href="#" id="back-to-top" aria-label="Back to top" title="Back to top">&#8679;</a>
   <script src="back-to-top.js"></script>
+  <script src="menu-sticky.js"></script>
   </body>
   </html>
   
